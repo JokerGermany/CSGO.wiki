@@ -2,6 +2,7 @@
 <p>
 	<span style="font-size: 26px;">Allgemein</span>
 </p>
+<h4> Befehle</h3>
 <table style="width: 100%;">
 	<thead>
 		<tr>
