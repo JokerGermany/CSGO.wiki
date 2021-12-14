@@ -49,7 +49,7 @@
 </table>
 <p>
 	<p>
-		<span style="font-size: 26px;">Training</span>
+		<h2 style="font-size: 26px;">Training</h2>
 	</p>
 	<table style="width: 100%;">
 		<thead>
@@ -147,4 +147,4 @@
 		</tbody>
 	</table>
 </p>
-					
+											
