@@ -157,7 +157,7 @@
 																<span style="font-size: 15px;">Konnte ich leider bisher nur mit Bots testen:</span>
 															</p>
 															<p>
-																<span style="font-size: 15px;">[ATTACH]9696[/ATTACH]</span>
+																
 															</p>
 															<p>
 																<br/>
