@@ -1,4 +1,4 @@
-<p>Mein Ziel ist es nicht alle Befehle aufzuschreiben sondern, die häufig zum Training genutzten</p>
+<!-- <p>Mein Ziel ist es nicht alle Befehle aufzuschreiben sondern, die häufig zum Training genutzten</p>
 <p>
 	<span style="font-size: 26px;">Allgemein</span>
 </p>
@@ -146,7 +146,7 @@
 															</p>
 															<p>
 																<span style="font-size: 22px;">Server:</span>
-															</p>
+															</p>-->
 															<p>
 																<span style="font-size: 15px;">Set Launch Options in Steam:</span>
 															</p>
