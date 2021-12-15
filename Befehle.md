@@ -1,5 +1,5 @@
 <div>
-	<h1>Server Befehle</h1>
+	<h1>Server</h1>
 	<table style="width: 100%;">
 		<thead>
 			<tr>
