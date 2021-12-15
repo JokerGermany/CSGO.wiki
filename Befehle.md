@@ -44,8 +44,12 @@
 				</td>
 			</tr>
 			<tr>
-				<td>sv_coaching_enabled 1</td>
+				<td>sv_coaching_enabled 0/1</td>
 				<td>Coaching</td>
+			</tr>
+			<tr>
+				<td>sv_cheats 0/1</td>
+				<td>Erlaubt oder verweigert Cheats</td>
 			</tr>
 		</tbody>
 	</table>
@@ -80,7 +84,11 @@
 			</tr>
 			<tr>
 				<td>sv_infinite_ammo</td>
-				<td>unbegrenzte Munition</td>
+				<td>Einstellung der Munition
+					<br>0 - Begrenzte Munition
+					<br>1 - Unbegrenzte Munition ohne Nachladen
+					<br>2 - Unbegrenzte Munition mit Nachladen
+				</td>
 			</tr>
 			<tr>
 				<td>sv_showimpacts</td>
@@ -169,3 +177,9 @@
 		</tbody>
 	</table>
 </div>
+<footer>
+	<p>
+		0 = aus<br>
+		1 = an
+	</p>
+</footer>
