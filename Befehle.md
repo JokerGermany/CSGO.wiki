@@ -177,9 +177,3 @@
 		</tbody>
 	</table>
 </div>
-<footer>
-	<p>
-		0 = aus<br>
-		1 = an
-	</p>
-</footer>
