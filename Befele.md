@@ -126,7 +126,7 @@
 </p>
 <div>
 	<p>
-		<h1>Sonstiges</h1>
+		<h1>Sonstige</h1>
 	</p>
 	<table style="width: 100%;">
 		<thead>
