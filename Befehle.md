@@ -26,7 +26,8 @@
 			</tr>
 			<tr>
 				<td>mp_respawn_immunitytime</td>
-				<td>Wie lange man nach respawn unbesiegbar ist. Kann sinnvoll auf DM Karten sein, bei denen man ohne Deckung leider direkt gegenüber spawnt...
+				<td>Wie lange man nach respawn unbesiegbar ist. 
+					<br>Kann sinnvoll auf DM Karten sein, bei denen man ohne Deckung leider direkt gegenüber spawnt...
 					<br>Achtung:
 					<br>1. Überschneidet sich mit mp_freezetime
 					<br>2. Hat unfaire Effekte. (Am besten verstecken bis Effekt vorüber ist ;) 
@@ -37,14 +38,14 @@
 				<td>Bots kicken</td>
 			</tr>
 			<tr>
-				<td>mp_restartgame</td>
+				<td>mp_restartgame (Zahl in Sec.)</td>
 				<td>Game Neustarten, zahl dahinter sind die Sekunden bis Neustart.
 					<br>Setzt NICHT die Servereinstellungen zurück!
 				</td>
 			</tr>
 			<tr>
-				<td>Coaching</td>
 				<td>sv_coaching_enabled 1</td>
+				<td>Coaching</td>
 			</tr>
 		</tbody>
 	</table>
@@ -82,16 +83,8 @@
 				<td>unbegrenzte Munition</td>
 			</tr>
 			<tr>
-				<td>mp_weapon_self_inflict_amount</td>
-				<td>Geht ein Schuss daneben, verletzt man sich selbst. (bis auf 1hp runter)<br>Ich empfehle einen Wert wie 0.25 oder kleiner.</td>
-			</tr>
-			<tr>
 				<td>sv_showimpacts</td>
 				<td>Einschüsse anzeigen</td>
-			</tr>
-			<tr>
-				<td>sv_regeneration_force_on</td>
-				<td>Regeneriert Leben</td>
 			</tr>
 			<tr>
 				<td>cl_grenadepreview</td>
@@ -164,6 +157,14 @@
 			<tr>
 				<td>mp_damage_vampiric_amount</td>
 				<td>Der am Gegner gemachte Schaden wird "zurückgewonnen"</td>
+			</tr>
+			<tr>
+				<td>sv_regeneration_force_on</td>
+				<td>Regeneriert Leben</td>
+			</tr>
+			<tr>
+				<td>mp_weapon_self_inflict_amount</td>
+				<td>Geht ein Schuss daneben, verletzt man sich selbst. (bis auf 1hp runter)<br>Ich empfehle einen Wert wie 0.25 oder kleiner.</td>
 			</tr>
 		</tbody>
 	</table>
