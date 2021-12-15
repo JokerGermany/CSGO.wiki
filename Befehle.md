@@ -1,4 +1,4 @@
-<div>
+<div style="border: solid">
 	<p>	Solange nichts anderes Beschrieben ist gilt<br>
 		0 = aus<br>
 		1 = an
@@ -73,7 +73,7 @@
 		</thead>
 		<tbody>
 			<tr>
-				<td>mp_autoteambalance</td>
+				<td>mp_autoteambalance 0/1</td>
 				<td>Nach einer Runde gleich viele Leute auf einer Seite zu haben.</td>
 			</tr>
 			<tr>
@@ -81,7 +81,7 @@
 				<td>Leute können joinen wo sie wollen.</td>
 			</tr>
 			<tr>
-				<td>mp_damage_headshot_only</td>
+				<td>mp_damage_headshot_only 0/1</td>
 				<td>Nur Headshots machen Schaden</td>
 			</tr>
 			<tr>
@@ -97,22 +97,30 @@
 				</td>
 			</tr>
 			<tr>
-				<td>sv_showimpacts</td>
+				<td>sv_showimpacts 0/1</td>
 				<td>Einschüsse anzeigen</td>
 			</tr>
 			<tr>
-				<td>cl_grenadepreview</td>
+				<td>cl_grenadepreview 0/1</td>
 				<td>Zeigt zu erwartende Flugbahn von Nades (sv_cheats benötigt!)</td>
 			</tr>
 			<tr>
-				<td>sv_grenade_trajectory</td>
+				<td>sv_grenade_trajectory 0/1</td>
 				<td>Zeigt Flugbahn nach werfen der Nades an (sv_cheats benötigt!)</td>
 			</tr>
 			<tr>
-				<td>sv_showimpacts_penetration</td>
+				<td>sv_showimpacts_penetration 0/1</td>
 				<td>Zeigt Details zum Schuss an:
 					<br>Durch welches Material, wie lang war der Schuss usw.
 				</td>
+			</tr>
+			<tr>
+				<td>mp_buy_anywhere 0/1</td>
+				<td>Auf der ganzen Map kaufen</td>
+			</tr>
+			<tr>
+				<td>sv_rethrow_last_grenade</td>
+				<td>Wieder holt die letzte geworfene Granate</td>
 			</tr>
 			<tr>
 				<td>bot_zombie</td>
@@ -144,6 +152,10 @@
 			<tr>
 				<td>invnextgun</td>
 				<td>Switcht auf die nächste Schusswaffe</td>
+			</tr>
+			<tr>
+				<td>r_cleardecals</td>
+				<td>Entfernt Bludspritzer und Einschusslöcher</td>
 			</tr>
 		</tbody>
 	</table>
