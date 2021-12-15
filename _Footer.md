@@ -1,3 +1,1 @@
-Solange nichts anderes Beschrieben ist gilt<br>
-0 = aus<br>
-1 = an
+Rechtschreibfehler sind Absichtlich hinterlassen worden und dienen zur Belustigung des Lesers. ;)
