@@ -49,7 +49,7 @@
 </table>
 <p>
 	<p>
-		<h2 style="font-size: 26px;">Training</h2>
+		<h2>Training</h2>
 	</p>
 	<table style="width: 100%;">
 		<thead>
@@ -124,9 +124,9 @@
 		</tbody>
 	</table>
 </p>
-<p>
+<div>
 	<p>
-		<span style="font-size: 26px;">Sonstiges</span>
+		<h1>Sonstiges</h1>
 	</p>
 	<table style="width: 100%;">
 		<thead>
@@ -146,5 +146,5 @@
 			</tr>
 		</tbody>
 	</table>
-</p>
+</div>
 											
