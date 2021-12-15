@@ -1,53 +1,55 @@
-<h1>Server</h1>
-<table style="width: 100%;">
-	<thead>
-		<tr>
-			<th>Befehl</th>
-			<th>Bemerkung</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td>mp_freezetime</td>
-			<td>Zeit vor dem Kaufen in dem sich der Spieler nicht bewegen, aber z.B. kaufen kann</td>
-		</tr>
-		<tr>
-			<td>mp_free_armor</td>
-			<td>Armor automatisch bei Rundenbeginn
-				<br>0 - Aus
-				<br>1 - Kevlar
-				<br>2 - Kevlar + Helmet
-			</td>
-		</tr>
-		<tr>
-			<td>mp_round_restart_delay</td>
-			<td>Wie lange man nach Rundenende noch rumrennen kann ;)</td>
-		</tr>
-		<tr>
-			<td>mp_respawn_immunitytime</td>
-			<td>Wie lange man nach respawn unbesiegbar ist. Kann sinnvoll auf DM Karten sein, bei denen man ohne Deckung leider direkt gegenüber spawnt...
-				<br>Achtung:
-				<br>1. Überschneidet sich mit mp_freezetime
-				<br>2. Hat unfaire Effekte. (Am besten verstecken bis Effekt vorüber ist ;) 
-			</td>
-		</tr>
-		<tr>
-			<td>bot_kick</td>
-			<td>Bots kicken</td>
-		</tr>
-		<tr>
-			<td>mp_restartgame</td>
-			<td>Game Neustarten, zahl dahinter sind die Sekunden bis Neustart.
-				<br>Setzt NICHT die Servereinstellungen zurück!
-			</td>
-		</tr>
-		<tr>
-			<td>Coaching</td>
-			<td>sv_coaching_enabled 1</td>
-		</tr>
-	</tbody>
-</table>
-<p>
+<div>
+	<h1>Server Befehle</h1>
+	<table style="width: 100%;">
+		<thead>
+			<tr>
+				<th>Befehl</th>
+				<th>Bemerkung</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>mp_freezetime</td>
+				<td>Zeit vor dem Kaufen in dem sich der Spieler nicht bewegen, aber z.B. kaufen kann</td>
+			</tr>
+			<tr>
+				<td>mp_free_armor</td>
+				<td>Armor automatisch bei Rundenbeginn
+					<br>0 - Aus
+					<br>1 - Kevlar
+					<br>2 - Kevlar + Helmet
+				</td>
+			</tr>
+			<tr>
+				<td>mp_round_restart_delay</td>
+				<td>Wie lange man nach Rundenende noch rumrennen kann ;)</td>
+			</tr>
+			<tr>
+				<td>mp_respawn_immunitytime</td>
+				<td>Wie lange man nach respawn unbesiegbar ist. Kann sinnvoll auf DM Karten sein, bei denen man ohne Deckung leider direkt gegenüber spawnt...
+					<br>Achtung:
+					<br>1. Überschneidet sich mit mp_freezetime
+					<br>2. Hat unfaire Effekte. (Am besten verstecken bis Effekt vorüber ist ;) 
+				</td>
+			</tr>
+			<tr>
+				<td>bot_kick</td>
+				<td>Bots kicken</td>
+			</tr>
+			<tr>
+				<td>mp_restartgame</td>
+				<td>Game Neustarten, zahl dahinter sind die Sekunden bis Neustart.
+					<br>Setzt NICHT die Servereinstellungen zurück!
+				</td>
+			</tr>
+			<tr>
+				<td>Coaching</td>
+				<td>sv_coaching_enabled 1</td>
+			</tr>
+		</tbody>
+	</table>
+</div>
+<div>
 	<p>
 		<h2>Training</h2>
 	</p>
@@ -123,7 +125,7 @@
 			</tr>
 		</tbody>
 	</table>
-</p>
+</div>
 <div>
 	<p>
 		<h1>Sonstige</h1>
