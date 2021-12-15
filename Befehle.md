@@ -70,10 +70,6 @@
 				<td>Leute können joinen wo sie wollen.</td>
 			</tr>
 			<tr>
-				<td>mp_teammates_are_enemies</td>
-				<td>Free for All (Interessant im DM)</td>
-			</tr>
-			<tr>
 				<td>mp_damage_headshot_only</td>
 				<td>Nur Headshots machen Schaden</td>
 			</tr>
@@ -140,11 +136,17 @@
 		<tbody>
 			<tr>
 				<td>mp_teammates_are_enemies 0/1</td>
-				<td>Jeder gegen Jeden ;)</td>
+				<td>Jeder gegen Jeden 
+					<br>Free for All (Interessant im DM);)</br>
+				</td>
 			</tr>
 			<tr>
 				<td>mp_randomspawn 0/1</td>
 				<td>Zufälliger Spawnpunkt.</td>
+			</tr>
+			<tr>
+				<td>mp_teammates_are_enemies</td>
+				<td></td>
 			</tr>
 		</tbody>
 	</table>
