@@ -121,7 +121,8 @@
 <div>
 	<p>
 		<h1>Client</h1>
-		<table style="width: 100%;">
+	</p>
+	<table style="width: 100%;">
 		<thead>
 			<tr>
 				<th>Befehl</th>
@@ -132,15 +133,13 @@
 			<tr>
 				<td>bind "(taste)" "(Befehl)"</td>
 				<td>Man kann Tasten mit Befehlen verbinden</td>
-			</td>
+			</tr>
 			<tr>
 				<td>invnextgun</td>
 				<td>Switcht auf die nächste Schusswaffe</td>
-			</td>
-			<tr>
-				
-	</p>
-	
+			</tr>
+		</tbody>
+	</table>
 </div>
 <div>
 	<p>
