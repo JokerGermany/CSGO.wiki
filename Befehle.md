@@ -82,10 +82,6 @@
 				<td>unbegrenzte Munition</td>
 			</tr>
 			<tr>
-				<td>mp_damage_vampiric_amount</td>
-				<td>Der am Gegner gemachte Schaden wird "zurückgewonnen"</td>
-			</tr>
-			<tr>
 				<td>mp_weapon_self_inflict_amount</td>
 				<td>Geht ein Schuss daneben, verletzt man sich selbst. (bis auf 1hp runter)<br>Ich empfehle einen Wert wie 0.25 oder kleiner.</td>
 			</tr>
@@ -124,6 +120,30 @@
 </div>
 <div>
 	<p>
+		<h1>Client</h1>
+		<table style="width: 100%;">
+		<thead>
+			<tr>
+				<th>Befehl</th>
+				<th>Bemerkung</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>bind "(taste)" "(Befehl)"</td>
+				<td>Man kann Tasten mit Befehlen verbinden</td>
+			</td>
+			<tr>
+				<td>invnextgun</td>
+				<td>Switcht auf die nächste Schusswaffe</td>
+			</td>
+			<tr>
+				
+	</p>
+	
+</div>
+<div>
+	<p>
 		<h1>Sonstige</h1>
 	</p>
 	<table style="width: 100%;">
@@ -136,13 +156,15 @@
 		<tbody>
 			<tr>
 				<td>mp_teammates_are_enemies 0/1</td>	
-				<td> Jeder gegen Jeden;)
-					<br>Free for All (Interessant im DM)
-				</td>
+				<td> Free for All (Interessant im DM)</td>
 			</tr>
 			<tr>
 				<td>mp_randomspawn 0/1</td>
 				<td>Zufälliger Spawnpunkt.</td>
+			</tr>
+			<tr>
+				<td>mp_damage_vampiric_amount</td>
+				<td>Der am Gegner gemachte Schaden wird "zurückgewonnen"</td>
 			</tr>
 		</tbody>
 	</table>
