@@ -1,4 +1,10 @@
 <div>
+	<p>	Solange nichts anderes Beschrieben ist gilt<br>
+		0 = aus<br>
+		1 = an
+	</p>
+</div>
+<div>
 	<h1>Server</h1>
 	<table style="width: 100%;">
 		<thead>
